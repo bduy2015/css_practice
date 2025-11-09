@@ -1,0 +1,65 @@
+
+$secondary-color: black
+$third-color: blue
+@use 'variable' as *
+
+@mixin flex-center
+  display: flex
+  justify-content: center
+  align-items: center
+
+:root
+  --main-color: red
+
+container
+  color: $main-color
+
+
+.padding
+  padding: 20px
+
+.custom-table
+  color: $secondary-color
+  background-color: var(--main-color)
+  @include flex-center
+  @extend .padding  /* kế thừa style */
+
+/* 2 cái cùng class */
+/* .custom-table.background-black 
+  color: yellow */
+
+.custom-table
+  &.background-black 
+    color: yellow  
+
+.custom-table
+  a
+    color: purple
+
+
+table
+  width: 1200px
+
+  th
+    width: 200px
+
+    &:hover
+      background-color: $third-color
+
+
+
+.btn
+  &--small
+    width: 20px
+  
+  &--large
+    width: 60px
+
+
+input[type=text]
+  width: 50%
+  color: green
+
+input[type=radio]
+  color: orange
+  width: 10px

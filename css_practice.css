@@ -1,0 +1,60 @@
+@charset "UTF-8";
+:root {
+  --main-color: red;
+}
+
+container {
+  color: #333;
+}
+
+.padding, .custom-table {
+  padding: 20px;
+}
+
+.custom-table {
+  color: black;
+  background-color: var(--main-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 2 cái cùng class */
+/* .custom-table.background-black 
+ * color: yellow */
+.custom-table.background-black {
+  color: yellow;
+}
+
+.custom-table a {
+  color: purple;
+}
+
+table {
+  width: 1200px;
+}
+table th {
+  width: 200px;
+}
+table th:hover {
+  background-color: blue;
+}
+
+.btn--small {
+  width: 20px;
+}
+.btn--large {
+  width: 60px;
+}
+
+input[type=text] {
+  width: 50%;
+  color: green;
+}
+
+input[type=radio] {
+  color: orange;
+  width: 10px;
+}
+
+/*# sourceMappingURL=css_practice.css.map */
