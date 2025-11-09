@@ -29,6 +29,9 @@ container {
 .custom-table a {
   color: purple;
 }
+.custom-table .blue {
+  background-color: blue;
+}
 
 table {
   width: 1200px;
